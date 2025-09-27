@@ -1,0 +1,51 @@
+.main {
+    border: 5px double rgb(195, 54, 223);
+    border-radius: 10px;
+    width: 300px;
+    height: 400px;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: center;
+    background-color: rgb(170, 206, 212)
+}
+
+.result {
+    width: 96%;
+    position: relative;
+    border-radius: 10px;
+    margin-top: 6px;
+    padding-top: 30px;
+    background-color: rgb(224, 133, 224);
+    color: #1b191a;
+}
+
+.clearBtn {
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 10px;
+    padding-top: 20px;
+    margin-bottom: 30px;
+    background-color: rgb(224, 133, 224);
+    font-weight: bold;
+    font-size: larger;
+}
+
+.btn {
+    background-color: rgb(211, 139, 195);
+    font-weight: bold;
+    width: 50px;
+    padding: 10px;
+    margin: 6px;
+    border-radius: 10px;
+}
+
+.halfBtn {
+    background-color: #fa5fcb;
+    width: 98px;
+    padding: 6px;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: larger;
+    border-radius: 20px;
+}
